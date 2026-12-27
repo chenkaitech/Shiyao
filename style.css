@@ -20,3 +20,9 @@ p{margin:0;color:#345457;text-wrap:pretty}.email{display:inline-block;margin-top
 aside{padding:34px;border-radius:24px;background:#e4efe9}footer{padding:24px 6px 40px;border-top:1px solid var(--rule);font-size:14px;color:#416466}
 @media(max-width:760px){nav{font-size:14px;gap:14px;flex-wrap:wrap;padding:14px 0}.brand{font-size:20px;gap:7px}.brand img{width:34px;height:34px}button{padding:5px 12px}.coast{min-height:610px;align-items:flex-start;background:linear-gradient(180deg,#c4ead9 16%,#d0eddef5 43%,transparent 72%),url(assets/day.webp) 66% bottom / auto 79% no-repeat}.coast p{font-size:17px;max-width:350px;margin:16px 0 22px}header{padding:34px 22px;border-radius:24px}article,aside{margin:30px auto}article{padding:0 7px}aside{padding:24px}h1{font-size:clamp(35px,9.9vw,52px);margin-bottom:15px}section{padding:24px 0}}
 @media(max-width:385px){nav{gap:11px;font-size:13px}.brand img{display:none}.coast{min-height:570px}button{padding:5px 9px}.compact{padding:26px 18px}}
+
+.showcase{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,3vw,44px);max-width:960px;margin:68px auto 35px}
+figure{margin:0;text-align:center;font-weight:620}
+figure img{display:block;width:100%;height:auto;border-radius:14% / 6.5%;box-shadow:0 10px 24px #05323124;outline:1px solid #08363433}
+figcaption{margin:18px 0 0;color:var(--green)}
+@media(max-width:600px){.showcase{margin:36px auto 18px;gap:10px}figcaption{font-size:13px;margin-top:10px}}
